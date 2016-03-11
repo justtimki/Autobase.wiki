@@ -1,0 +1,2 @@
+### Decription of project
+Autobase system. **Dispatcher** distributes **orders** on **trips** between **drivers**, each of which is assigned a **car**. On the **trip** may be assigned **car** is in good condition and the characteristics of which comply with the **order**. The **driver** makes a mark on the **trip** and **car** condition.
